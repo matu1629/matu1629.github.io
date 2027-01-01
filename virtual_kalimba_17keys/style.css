@@ -1,0 +1,144 @@
+﻿:root {
+    --base_size: 5000em;
+}
+
+main {
+    width: 80%;
+}
+
+* {
+    font-family: 'Courier New', Courier, monospace;
+}
+
+body {
+    background-color: black;
+    color: aquamarine;
+    margin: 1px;
+    text-align: center;
+    font-size: large;
+}
+
+#kalimba {
+    margin: auto;
+    width: fit-content;
+    border-color: black;
+    border-radius: 0.5em;
+    padding: 0.25em;
+    border-width: 0px;
+}
+
+#wrap {
+    font-size:0;
+}
+
+.start {
+    background-color: peru;
+    box-shadow: 0.25em 0.25em 0.25em brown;
+}
+
+.stop {
+    background-color: gray;
+    box-shadow: 0.25em 0.25em 0.25em darkgray;
+}
+
+.key {
+    font-size: medium;
+    color: black;
+    width: 2.2em;
+    margin: 0.25em 0.25em 0.5em 0.25em;
+    border: solid;
+    border-radius: 0.25em 0.25em 0.75em 0.75em;
+    border-color: black;
+    border-width: 0px;
+    box-shadow: 0.25em 0.25em 0.25em black;
+    display: inline-block;
+    background-color: silver;
+}
+
+.release {
+    background-color: silver;
+}
+
+.touch {
+    background-color: darkgray;
+}
+
+#d6 {
+    height: calc((var(--base_size) / 1174.659));
+}
+
+#b5 {
+    height: calc((var(--base_size) / 987.767));
+}
+
+#g5 {
+    height: calc((var(--base_size) / 783.991));
+}
+
+#e5 {
+    height: calc((var(--base_size) / 659.255));
+}
+
+#c5 {
+    height: calc((var(--base_size) / 523.251));
+}
+
+#a4 {
+    height: calc((var(--base_size) / 440.000));
+}
+
+#f4 {
+    height: calc((var(--base_size) / 349.228));
+}
+
+#d4 {
+    height: calc((var(--base_size) / 293.665));
+}
+
+#c4 {
+    height: calc((var(--base_size) / 261.626));
+}
+
+#e4 {
+    height: calc((var(--base_size) / 329.628));
+}
+
+#g4 {
+    height: calc((var(--base_size) / 391.995));
+}
+
+#b4 {
+    height: calc((var(--base_size) / 493.883));
+}
+
+#d5 {
+    height: calc((var(--base_size) / 587.330));
+}
+
+#f5 {
+    height: calc((var(--base_size) / 698.456));
+}
+
+#a5 {
+    height: calc((var(--base_size) / 880.000));
+}
+
+#c6 {
+    height: calc((var(--base_size) / 1046.502));
+}
+
+#e6 {
+    height: calc((var(--base_size) / 1318.510));
+}
+
+@media screen and (max-width:800px) {
+    main {
+        width: 100%;
+    }
+
+    .key {
+        font-size: small;
+        width: 1.5em;
+        margin: 0.25em 0.1em 1.25em 0.1em;
+    }
+}
